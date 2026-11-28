@@ -1,0 +1,16 @@
+.admin-shell .shop-workspace-summary{grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem}
+.admin-shell .shop-workspace-summary .workspace-stat{gap:.3rem;padding:.85rem 1rem}
+.admin-shell .workspace-delivery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start}
+.admin-shell .workspace-delivery-grid>.delivery-location{padding:1.1rem;border:1px solid var(--admin-border);border-radius:.85rem;background:#fff}
+.admin-shell .workspace-panel>.payment-history{margin-top:1rem}
+.admin-shell .workspace-panel .shop-item-policy{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.admin-shell .workspace-panel .shop-item-policy>.field:first-child{grid-column:1/-1}
+.admin-shell .workspace-panel .shop-product>img{width:4rem;height:4rem}
+@media(max-width:800px){
+  .admin-shell .shop-workspace-summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .admin-shell .workspace-delivery-grid{grid-template-columns:1fr}
+}
+@media(max-width:420px){
+  .admin-shell .shop-workspace-summary .workspace-stat{padding:.75rem}
+  .admin-shell .shop-workspace-summary .workspace-stat>strong{font-size:1rem}
+}

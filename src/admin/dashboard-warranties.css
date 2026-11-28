@@ -1,0 +1,20 @@
+.admin-shell .dashboard-warranties{margin-bottom:1rem;border-color:#b8d1de;background:#f9fcff}
+.admin-shell .dashboard-warranty-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}
+.admin-shell .dashboard-warranty-heading>div{display:flex;align-items:flex-start;gap:.75rem;min-width:0}
+.admin-shell .dashboard-warranty-icon{display:grid;place-items:center;flex-shrink:0;width:2.6rem;height:2.6rem;border-radius:.6rem;background:#dfeff5;color:#215f77}
+.admin-shell .dashboard-warranty-heading h2{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:1.2rem;line-height:1.4;color:#21465e}
+.admin-shell .dashboard-warranty-heading p{font-size:.9rem;line-height:1.6;color:#4b6178;margin-top:.25rem}
+.admin-shell .dashboard-warranty-heading>.text-link{font-size:.9rem}
+.admin-shell .dashboard-warranty-list{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin:0;padding:0}
+.admin-shell .dashboard-warranty-list>li{display:grid;align-content:space-between;gap:.7rem;padding:.85rem 1rem;background:#fff;border:1px solid #c8dbe6;border-radius:.65rem;min-width:0}
+.admin-shell .dashboard-warranty-info{display:grid;gap:.3rem;min-width:0}
+.admin-shell .dashboard-warranty-reference{display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;color:#29546b;font-size:.9rem}
+.admin-shell .dashboard-warranty-reference .badge{font-size:.8rem;line-height:1.4}
+.admin-shell .dashboard-warranty-info h3{font-size:1rem;line-height:1.5;color:#20445c;overflow-wrap:anywhere}
+.admin-shell .dashboard-warranty-info p{font-size:.85rem;line-height:1.6;overflow-wrap:anywhere}
+.admin-shell .dashboard-warranty-list>li>.btn{justify-self:start}
+.admin-shell .dashboard-warranty-more{font-size:.85rem;color:#4b6178;line-height:1.6;margin-top:.8rem}
+.admin-shell .dashboard-warranties-empty{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;padding:.8rem 1rem;margin-bottom:1rem;border:1px solid #cbdbe5;background:#f7fafc;border-radius:.75rem;color:#4b6178;font-size:.9rem}
+.admin-shell .dashboard-warranties-empty>.text-link{margin-left:auto;font-size:.85rem}
+@media(max-width:900px){.admin-shell .dashboard-warranty-list{grid-template-columns:1fr}}
+@media(max-width:600px){.admin-shell .dashboard-warranty-list>li{gap:.75rem;padding:.85rem}.admin-shell .dashboard-warranty-list>li>.btn{width:100%}.admin-shell .dashboard-warranty-heading{gap:.65rem}.admin-shell .dashboard-warranty-heading>.text-link{min-height:2.75rem}.admin-shell .dashboard-warranties-empty>.text-link{margin-left:0}}

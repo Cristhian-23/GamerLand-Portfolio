@@ -1,0 +1,21 @@
+{
+  "id": "/admin",
+  "name": "GAMERLAND PC Taller",
+  "short_name": "Gamerland",
+  "description": "Agenda, órdenes, clientes y tienda de GAMERLAND PC.",
+  "lang": "es-CO",
+  "dir": "ltr",
+  "start_url": "/admin",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#142c40",
+  "icons": [
+    {
+      "src": "/assets/demo-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

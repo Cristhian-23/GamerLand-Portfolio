@@ -1,0 +1,66 @@
+/* Marca, pagos y reseñas compartidos entre ambos portales. */
+.brand-logo { width: 56px; height: 56px; object-fit: cover; border-radius: 12px; flex-shrink: 0; box-shadow: 0 0 0 1px #28dbee38; }
+.brand-light .brand-logo { box-shadow: 0 0 20px #20d9ff1c; }
+.commerce-payment, .commerce-review { display: flex; flex-direction: column; gap: 22px; }
+.commerce-payment h3, .commerce-review h3 { font-size: 1.3rem; display: flex; align-items: center; gap: 10px; line-height: 1.4; }
+.commerce-payment h3 svg { flex-shrink: 0; }
+.commerce-payment p, .commerce-review p { font-size: 1rem; line-height: 1.75; overflow-wrap: anywhere; }
+.commerce-payment .field-hint { font-size: .9rem; }
+.payment-price-state { display:grid; gap:8px; padding:18px; border:1px solid #b4cdd8; background:#eff8fa; border-radius:12px; }
+.payment-price-state>strong { color:#164158; font-size:1.05rem; line-height:1.5; }
+.commerce-payment .payment-price-state p { font-size:.95rem; color:#3e6074; line-height:1.6; }
+.commerce-payment .payment-credit-note { padding:16px; border-radius:10px; background:#eff8ef; border:1px solid #a6c4a6; color:#254c32; }
+.commerce-payment .payment-adjustment-note { font-size:.95rem; line-height:1.65; color:#496279; border-left:3px solid #99b3c6; padding-left:14px; }
+.commerce-payment .payment-required-note { padding:16px; border:1px solid #dac491; border-radius:10px; background:#fff8e9; font-size:.95rem; }
+.payment-required-note>strong { display:block; margin-bottom:6px; }
+.payment-details { border:1px solid #b8c9d6; border-radius:10px; padding:16px; background:#f8fbfc; }
+.payment-details>summary { font-size:1rem; font-weight:650; cursor:pointer; color:#1d506b; line-height:1.5; }
+.payment-details>summary:focus-visible { outline:3px solid #087e9d; outline-offset:4px; border-radius:3px; }
+.payment-details[open]>.payment-options,.payment-details[open]>p,.payment-details[open]>time { margin-top:16px; }
+.payment-step-title { font-size:1.05rem; color:#183f55; line-height:1.5; }
+.commerce-payment .btn, .commerce-review .btn { align-self: flex-start; max-width: 100%; }
+.payment-options { border: 0; padding: 0; margin: 0; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+.payment-options legend { font-size: 1rem; font-weight: 700; margin-bottom: 12px; }
+.payment-options label { display: flex; align-items: flex-start; gap: 13px; padding: 18px; border: 1px solid #aebed4; border-radius: 12px; background: #fff; cursor: pointer; }
+.payment-options input { margin-top: 5px; }
+.payment-options label.selected { border-color: #087e9d; box-shadow: 0 0 0 1px #087e9d; background: #effcfe; }
+.payment-options strong { display: block; font-size: 1rem; line-height: 1.5; }
+.payment-options small { display: block; color: #52617b; font-size: .9rem; line-height: 1.7; margin-top: 6px; }
+.payment-options:disabled label { cursor: default; }
+.payment-breakdown { margin: 0; display: flex; flex-direction: column; gap: 14px; }
+.payment-breakdown > div { display: flex; justify-content: space-between; gap: 18px; font-size: 1rem; align-items: flex-start; }
+.payment-breakdown dt { color: #435875; }
+.payment-breakdown dd { margin: 0; font-weight: 700; text-align: right; white-space: nowrap; }
+.payment-breakdown .payment-due { border-top: 1px solid var(--line); padding-top: 18px; align-items: center; }
+.payment-due dd { font-size: 1.6rem; color: #08152f; }
+.payment-key-panel, .payment-link-panel { display: flex; flex-direction: column; gap: 16px; }
+.payment-key { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; background: #07142f; color: #fff; border-radius: 12px; padding: 18px; }
+.payment-key > strong { font-size: 1.5rem; letter-spacing: .5px; overflow-wrap: anywhere; }
+.payment-qr-link { width: 100%; max-width: 300px; align-self: center; }
+.payment-qr { display: block; width: 100%; height: auto; border-radius: 0; object-fit: contain; }
+.payment-selected-method { padding: 12px 16px; border-radius: 10px; background: #edf5f8; color: #1b4054; }
+.payment-recommended { display: inline-block; margin-left: 6px; padding: 2px 7px; background: #e3f3d1; border-radius: 5px; color: #345821; font-size: .9rem; }
+.payment-start-exception { padding: 18px; border: 1px solid #e0ba72; border-radius: 12px; background: #fff8e9; display: grid; gap: 12px; }
+.payment-start-exception h4, .payment-cash-panel h4 { display: flex; align-items: flex-start; gap: 8px; font-size: 1.05rem; line-height: 1.5; }
+.payment-start-exception h4>svg, .payment-cash-panel h4>svg { flex-shrink: 0; margin-top: 3px; }
+.payment-start-exception time { font-size: .9rem; color: #64512e; }
+.payment-cash-panel { display: grid; gap: 12px; padding: 18px; background: #f1f7f4; border: 1px solid #b4cabb; border-radius: 12px; }
+.payment-options label:focus-within { outline: 3px solid #087e9d; outline-offset: 3px; }
+.commerce-review form { display: flex; flex-direction: column; gap: 20px; }
+.review-stars { display: flex; gap: 4px; padding: 0; border: 0; margin: 0; min-width: 0; }
+.review-stars legend { font-size: 1rem; font-weight: 650; margin-bottom: 12px; }
+.review-stars label { position: relative; color: #63758f; font-size: 2rem; line-height: 1; cursor: pointer; padding: 0; min-width: 44px; max-width: 56px; flex: 1; min-height: 48px; display: grid; place-items: center; }
+.review-stars label.chosen { color: #926a00; }
+.review-stars input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.review-stars label:focus-within { outline: 3px solid #157cbd; border-radius: 5px; }
+.facebook-review-cta { display: flex; flex-direction: column; gap: 16px; border-top: 1px solid var(--line); padding-top: 22px; }
+.commerce-payment .payment-key .btn { flex-shrink: 0; align-self: center; }
+@media (max-width: 650px) {
+  .brand-logo { width: 50px; height: 50px; }
+  .commerce-payment, .commerce-review { gap: 18px; }
+  .commerce-payment .btn, .commerce-review .btn { width: 100%; }
+  .payment-options label { padding: 15px; }
+  .payment-key { justify-content: center; text-align: center; padding: 16px; }
+  .payment-due { flex-wrap: wrap; }
+  .payment-due dd { width: 100%; text-align: left; }
+}

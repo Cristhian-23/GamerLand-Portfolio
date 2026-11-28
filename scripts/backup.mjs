@@ -1,0 +1,15 @@
+import 'dotenv/config';
+import Database from 'better-sqlite3';
+import { mkdirSync, cpSync, existsSync } from 'node:fs';
+import { resolve, join } from 'node:path';
+const dataDir = resolve(process.env.DATA_DIR || './data');
+const dbPath = join(dataDir, 'gamerland.sqlite');
+if (!existsSync(dbPath)) throw new Error('No existe la base de datos. Inicia la app primero.');
+const destination = resolve(process.argv[2] || join(dataDir, 'backups', new Date().toISOString().replace(/[:.]/g, '-')));
+if (destination === dataDir || dataDir.startsWith(destination + '/')) throw new Error('Selecciona una carpeta de respaldo diferente a la carpeta de datos.');
+mkdirSync(destination, { recursive: true });
+const db = new Database(dbPath, { readonly: true });
+await db.backup(join(destination, 'gamerland.sqlite'));
+db.close();
+if (existsSync(join(dataDir, 'uploads'))) cpSync(join(dataDir, 'uploads'), join(destination, 'uploads'), { recursive: true });
+console.log(`Respaldo guardado en ${destination}. Contiene datos personales: guárdalo en un lugar privado.`);

@@ -1,0 +1,40 @@
+.admin-shell .dashboard-repair-timelines{margin-bottom:1rem;min-width:0}
+.admin-shell .repair-timelines-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:.75rem 1.2rem;flex-wrap:wrap;margin-bottom:.9rem}
+.admin-shell .repair-timelines-heading h2{display:flex;align-items:center;gap:.55rem;font-size:1.2rem;line-height:1.4;color:#21465e}
+.admin-shell .repair-timelines-heading h2>svg{flex-shrink:0;color:#2c7289}
+.admin-shell .repair-timelines-heading p{font-size:.88rem;line-height:1.6;color:#4b6178;margin-top:.3rem}
+.admin-shell .repair-timelines-counts{display:flex;align-items:center;gap:.45rem .65rem;flex-wrap:wrap;font-size:.85rem;color:#3a586c}
+.admin-shell .repair-timelines-counts .badge{font-size:.8rem}
+.admin-shell .repair-timelines-filters{display:grid;grid-template-columns:minmax(12rem,1.5fr) minmax(12rem,1fr);gap:.8rem;margin-bottom:.6rem}
+.admin-shell .repair-timelines-filters>label{display:grid;gap:.35rem;min-width:0;color:#304f65;font-size:.9rem;font-weight:650}
+.admin-shell .repair-timelines-filters input,.admin-shell .repair-timelines-filters select{font-weight:400}
+.admin-shell .repair-timelines-results{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;color:#526b7c;font-size:.8rem;margin:.55rem 0 .75rem}
+.admin-shell .repair-timelines-table-wrap{border:1px solid #cbdbe5;border-radius:.65rem;overflow:hidden;min-width:0}
+.admin-shell .repair-timelines-table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left;font-size:.9rem;line-height:1.55}
+.admin-shell .repair-timelines-table th{padding:.7rem .7rem;background:#edf3f8;color:#36566c;font-size:.82rem;font-weight:750;border-bottom:1px solid #cbdbe5}
+.admin-shell .repair-timelines-table td{padding:.8rem .7rem;vertical-align:top;border-bottom:1px solid #dbe5ec;overflow-wrap:anywhere}
+.admin-shell .repair-timelines-table tr:last-child>td{border-bottom:0}
+.admin-shell .repair-timelines-table th:nth-child(1){width:29%}
+.admin-shell .repair-timelines-table th:nth-child(2){width:18%}
+.admin-shell .repair-timelines-table th:nth-child(3){width:19%}
+.admin-shell .repair-timelines-table th:nth-child(4){width:20%}
+.admin-shell .repair-timelines-table th:nth-child(5){width:14%}
+.admin-shell .repair-timelines-table td>strong{display:block;color:#294b62;font-size:.95rem;line-height:1.45}
+.admin-shell .repair-timelines-table td small,.admin-shell .repair-timelines-equipment small{display:block;margin-top:.3rem;color:#526a7c;font-size:.8rem;line-height:1.55}
+.admin-shell .repair-timelines-equipment{min-width:0}
+.admin-shell .repair-timelines-equipment>strong{display:block;color:#20465f;font-size:.95rem;line-height:1.45}
+.admin-shell .repair-timelines-equipment>code{display:inline-block;font-size:.77rem;margin-top:.25rem;background:#edf3f7;color:#345d76}
+.admin-shell .repair-timelines-equipment>.repair-timelines-warranty{font-weight:700;color:#41677e}
+.admin-shell .repair-timelines-table .badge{font-size:.8rem;padding:.35rem .5rem;line-height:1.4}
+.admin-shell .repair-timelines-table td:last-child>.btn{font-size:.84rem;padding:.5rem .6rem;gap:.25rem;min-width:0}
+.admin-shell .repair-timelines-note{margin-top:.4rem}
+.admin-shell .repair-timelines-note>summary{cursor:pointer;color:#286881;font-size:.8rem;text-decoration:underline;text-underline-offset:.15rem;min-height:2rem;display:flex;align-items:center}
+.admin-shell .repair-timelines-note p{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.8rem;color:#4b6178;line-height:1.6;margin-top:.25rem}
+.admin-shell .repair-timelines-footer{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin-top:.75rem;color:#526b7c;font-size:.8rem}
+.admin-shell .repair-timelines-help{font-size:.8rem;color:#526b7c;line-height:1.65;margin-top:.7rem}
+.admin-shell .repair-timelines-loading{display:flex;align-items:center;justify-content:center;gap:.7rem;padding:1.5rem;color:#526b7c}
+.admin-shell .repair-timelines-no-results{display:grid;justify-items:start;gap:.6rem;padding:1rem;background:#f3f7fa;border:1px solid #d6e1e9;border-radius:.65rem;color:#466175}
+.admin-shell .dashboard-repair-timelines>.alert{margin-bottom:.75rem}
+.admin-shell .dashboard-repair-timelines>.alert button{margin-top:.6rem}
+@media(max-width:1150px){.admin-shell .repair-timelines-table-wrap{border:0;border-radius:0;overflow:visible}.admin-shell .repair-timelines-table,.admin-shell .repair-timelines-table tbody{display:block}.admin-shell .repair-timelines-table thead{display:none}.admin-shell .repair-timelines-table tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;padding:.9rem;border:1px solid #cbdbe5;border-radius:.65rem;margin-bottom:.7rem;background:#fff}.admin-shell .repair-timelines-table tr:last-child{margin-bottom:0}.admin-shell .repair-timelines-table td{display:block;padding:0;border:0;min-width:0}.admin-shell .repair-timelines-table td::before{content:attr(data-label);display:block;color:#536d7d;font-size:.78rem;font-weight:700;margin-bottom:.3rem}.admin-shell .repair-timelines-table td:first-child{grid-column:1/-1}.admin-shell .repair-timelines-table td:first-child::before,.admin-shell .repair-timelines-table td:last-child::before{display:none}.admin-shell .repair-timelines-table td:last-child{display:flex;align-items:flex-end;justify-content:flex-end}.admin-shell .repair-timelines-table td:last-child>.btn{min-height:2.75rem;font-size:.9rem}}
+@media(max-width:650px){.admin-shell .repair-timelines-filters{grid-template-columns:1fr;gap:.6rem}.admin-shell .repair-timelines-heading{gap:.65rem}.admin-shell .repair-timelines-table tr{gap:.85rem .65rem;padding:.85rem}.admin-shell .repair-timelines-table td:last-child{grid-column:1/-1}.admin-shell .repair-timelines-table td:last-child>.btn{width:100%}.admin-shell .repair-timelines-footer>.btn{width:100%}.admin-shell .repair-timelines-equipment>strong{font-size:1rem}.admin-shell .repair-timelines-table td>strong{font-size:1rem}}

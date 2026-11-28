@@ -1,0 +1,20 @@
+import React, {useState} from 'react';
+import {createPortal} from 'react-dom';
+import {Icon, Modal, Badge, Spinner, Empty} from '../components/UI';
+import {dateTime} from '../lib/api';
+
+export default function OwnerNotifications({controller,onOpen}) {
+  const [open,setOpen]=useState(false),[busy,setBusy]=useState(false),[error,setError]=useState('');
+  const {notifications,unreadCount}=controller;
+  const act=async action=>{setBusy(true);setError('');try{await action();}catch(error){setError(error.message);}finally{setBusy(false);}};
+  const openDetail=async notification=>{setBusy(true);setError('');setOpen(false);try{await onOpen(notification);}catch(error){setError(error.message);setOpen(true);}finally{setBusy(false);}};
+  return <><button className="btn secondary notification-bell" aria-label={`Notificaciones${unreadCount?`, ${unreadCount} sin leer`:''}`} onClick={()=>{setOpen(true);controller.refresh();}}><Icon name="Bell" size={20}/><span>Avisos</span>{unreadCount>0 && <b>{unreadCount>99?'99+':unreadCount}</b>}</button>
+    {/* The filtered topbar must not become the fixed dialog's containing block. */}
+    {open && createPortal(<Modal title="Notificaciones del negocio" onClose={()=>setOpen(false)} wide><div className="stack">
+      <div className="section-title"><p className="muted">{unreadCount?`${unreadCount} aviso(s) sin leer`:'Estás al día con tus avisos'}</p><button className="btn secondary small" disabled={busy || !unreadCount} onClick={()=>act(controller.markAllRead)}><Icon name="CheckCheck" size={18}/>Marcar todas leídas</button></div>
+      {(error || controller.error) && <div className="alert error" role="alert">{error || controller.error}</div>}
+      {controller.loading && !notifications.length?<Spinner/>:notifications.length?<div className="owner-notification-list">{notifications.map(notification=><article className={`owner-notification ${notification.readAt?'read':'unread'}`} key={notification.id}><div><Badge tone={notification.readAt?'neutral':'info'}>{notification.readAt?'Leída':'Nueva'}</Badge><span className="muted small-text">{dateTime(notification.createdAt)}</span></div><h3>{notification.title}</h3><p>{notification.body}</p><div className="owner-notification-actions"><button className="btn primary small" disabled={busy} onClick={()=>openDetail(notification)}>Ver detalle<Icon name="ArrowUpRight" size={18}/></button>{!notification.readAt && <button className="btn secondary small" disabled={busy} onClick={()=>act(()=>controller.markRead(notification.id))}>Marcar leída</button>}</div></article>)}</div>:<Empty icon="Bell" title="Todavía no hay avisos" description="Aquí encontrarás nuevas solicitudes, pedidos, garantías y reseñas del negocio."/>}
+      <section className="owner-push-settings"><div className="section-title"><h3>Avisos en este dispositivo</h3><Badge tone={controller.pushEnabled?'success':'neutral'}>{controller.pushEnabled?'Activados':'Desactivados'}</Badge></div><p className="muted small-text">Activa los avisos para recibir novedades aunque el panel esté cerrado. El navegador te solicitará permiso solo cuando pulses el botón.</p>{controller.pushError && <div className="alert error" role="alert">{controller.pushError}</div>}<button type="button" className="btn secondary" disabled={controller.pushBusy || (!controller.supported && !controller.pushEnabled)} onClick={controller.pushEnabled?controller.disablePush:controller.enablePush}><Icon name={controller.pushEnabled?'BellOff':'BellRing'} size={18}/>{controller.pushBusy?'Actualizando permiso…':controller.pushEnabled?'Desactivar en este dispositivo':'Activar avisos en este dispositivo'}</button>{!controller.supported && <p className="muted small-text">Este navegador no admite avisos en segundo plano. La campana seguirá mostrando todas las novedades.</p>}<p className="muted small-text">En iPhone o iPad, agrega el sitio a la pantalla de inicio y ábrelo desde ese acceso para activar los avisos. Al cerrar sesión se desactivan los avisos de la tienda en este dispositivo.</p></section>
+    </div></Modal>,document.querySelector('.admin-shell') || document.body)}
+  </>;
+}

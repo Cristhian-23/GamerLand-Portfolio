@@ -1,0 +1,17 @@
+.appointment-management{display:grid;gap:.8rem;margin-top:1rem;min-width:0}
+.appointment-attendance{display:grid;gap:.55rem;line-height:1.65;overflow-wrap:anywhere}
+.appointment-attendance:empty{display:none}
+.appointment-attendance .badge{justify-self:start;white-space:normal}
+.appointment-attendance p,.appointment-wait-policy p{font-size:1rem;line-height:1.65}
+.appointment-attendance.cancelled{padding:1rem;border:1px solid #d8b8b2;border-radius:.75rem;background:#fff3ef;color:#783d30}
+.appointment-wait-policy{padding:.9rem;border:1px solid #bdd4df;border-radius:.7rem;background:#eff7fb;color:#31586c;display:grid;gap:.5rem}
+.appointment-wait-policy.overdue{border-color:#ddc387;background:#fff7e5;color:#735326}
+.appointment-management .btn{min-height:44px;white-space:normal;text-align:center;overflow-wrap:anywhere}
+.appointment-management .alert{margin:0}
+.agenda-cancellations{margin-top:1.25rem;border-top:1px solid #c4d4e0;padding-top:1.2rem}
+.agenda-cancellations h3{font-size:1.1rem;margin-bottom:.5rem}
+.agenda-cancellations>.muted{margin-bottom:.8rem}
+.agenda-event.cancelled{background:#fff3ef;border-color:#d8b8b2;border-left-color:#a66452;color:#793f32}
+.agenda-event.cancelled small{color:#854f42}
+.agenda-event.cancelled:hover{background:#fce9e3}
+@media(max-width:700px){.appointment-management .btn{width:100%}.appointment-attendance.cancelled{padding:.85rem}}
